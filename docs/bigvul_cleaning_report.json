@@ -1,0 +1,248 @@
+{
+  "input_rows": 188636,
+  "input_columns": [
+    "",
+    "Access Gained",
+    "Attack Origin",
+    "Authentication Required",
+    "Availability",
+    "CVE ID",
+    "CVE Page",
+    "CWE ID",
+    "Complexity",
+    "Confidentiality",
+    "Integrity",
+    "Known Exploits",
+    "Publish Date",
+    "Score",
+    "Summary",
+    "Update Date",
+    "Vulnerability Classification",
+    "add_lines",
+    "codeLink",
+    "commit_id",
+    "commit_message",
+    "del_lines",
+    "file_name",
+    "files_changed",
+    "func_after",
+    "func_before",
+    "lang",
+    "lines_after",
+    "lines_before",
+    "parentID",
+    "patch",
+    "project",
+    "project_after",
+    "project_before",
+    "vul",
+    "vul_func_with_fix"
+  ],
+  "empty_function_rows": 0,
+  "invalid_binary_label_rows": 0,
+  "raw_class_counts": {
+    "0": 177736,
+    "1": 10900
+  },
+  "language_counts": {
+    "C": 185997,
+    "CPP": 2636,
+    "C++": 3
+  },
+  "top_20_cwe_all_rows": [
+    [
+      "CWE-119",
+      26497
+    ],
+    [
+      "CWE-20",
+      20501
+    ],
+    [
+      "CWE-399",
+      14806
+    ],
+    [
+      "CWE-264",
+      12487
+    ],
+    [
+      "CWE-416",
+      9780
+    ],
+    [
+      "CWE-200",
+      8636
+    ],
+    [
+      "CWE-125",
+      7717
+    ],
+    [
+      "CWE-189",
+      6964
+    ],
+    [
+      "CWE-362",
+      6073
+    ],
+    [
+      "CWE-476",
+      4572
+    ],
+    [
+      "CWE-190",
+      3671
+    ],
+    [
+      "CWE-254",
+      3000
+    ],
+    [
+      "CWE-787",
+      2918
+    ],
+    [
+      "CWE-284",
+      2425
+    ],
+    [
+      "CWE-732",
+      1480
+    ],
+    [
+      "CWE-310",
+      1478
+    ],
+    [
+      "CWE-400",
+      1282
+    ],
+    [
+      "CWE-772",
+      1205
+    ],
+    [
+      "CWE-59",
+      1049
+    ],
+    [
+      "CWE-617",
+      1026
+    ]
+  ],
+  "top_20_cwe_vulnerable_rows": [
+    [
+      "CWE-119",
+      2127
+    ],
+    [
+      "CWE-20",
+      1142
+    ],
+    [
+      "CWE-399",
+      736
+    ],
+    [
+      "CWE-125",
+      625
+    ],
+    [
+      "CWE-264",
+      508
+    ],
+    [
+      "CWE-200",
+      503
+    ],
+    [
+      "CWE-189",
+      337
+    ],
+    [
+      "CWE-416",
+      330
+    ],
+    [
+      "CWE-190",
+      307
+    ],
+    [
+      "CWE-362",
+      278
+    ],
+    [
+      "CWE-476",
+      215
+    ],
+    [
+      "CWE-787",
+      198
+    ],
+    [
+      "CWE-284",
+      177
+    ],
+    [
+      "CWE-254",
+      123
+    ],
+    [
+      "CWE-310",
+      94
+    ],
+    [
+      "CWE-415",
+      81
+    ],
+    [
+      "CWE-732",
+      66
+    ],
+    [
+      "CWE-404",
+      62
+    ],
+    [
+      "CWE-19",
+      55
+    ],
+    [
+      "CWE-79",
+      55
+    ]
+  ],
+  "missing_field_rows": {
+    "CWE ID": 36205,
+    "CVE ID": 13440,
+    "Score": 14022
+  },
+  "duplicate_function_groups_removed": 2927,
+  "duplicate_rows_removed": 1680,
+  "conflicting_label_groups_removed": 1282,
+  "conflicting_rows_removed": 2631,
+  "output_rows": 184325,
+  "output_class_counts": {
+    "0": 174754,
+    "1": 9571
+  },
+  "vulnerable_rows_with_line_labels": 9556,
+  "line_label_method_counts": {
+    "not_vulnerable": 174754,
+    "inserted_fix_anchor": 2286,
+    "deleted_or_replaced": 7270,
+    "unchanged": 15
+  },
+  "line_label_failure_reasons": {
+    "unchanged": 15
+  },
+  "line_label_method_note": "Deletion/replacement labels are old function line numbers; insertion-only fixes use an approximate anchor.",
+  "severity_mapping": {
+    "0": "unlabeled",
+    "(0,4)": "Low",
+    "[4,7)": "Medium",
+    "[7,9)": "High",
+    "[9,10]": "Critical"
+  }
+}

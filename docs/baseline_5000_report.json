@@ -1,0 +1,103 @@
+{
+  "model": "microsoft/codebert-base",
+  "device": "cuda",
+  "encoder_frozen": true,
+  "representation": "last_hidden_state CLS vector; long functions truncated to first 512 tokens",
+  "sampled_subset": true,
+  "max_examples_per_split": 5000,
+  "seed": 42,
+  "split_counts": {
+    "train": {
+      "sample_count": 5000,
+      "truncated_over_512": 1079
+    },
+    "validation": {
+      "sample_count": 5000,
+      "truncated_over_512": 1141
+    },
+    "test": {
+      "sample_count": 5000,
+      "truncated_over_512": 1138
+    }
+  },
+  "validation_metrics": {
+    "logistic_regression": {
+      "sample_count": 5000,
+      "accuracy": 0.811,
+      "precision": 0.3232577665827036,
+      "recall": 0.7347328244274809,
+      "f1": 0.4489795918367347,
+      "pr_auc": 0.3669295092492074,
+      "roc_auc": 0.858344802474947,
+      "confusion_matrix": [
+        [
+          3670,
+          806
+        ],
+        [
+          139,
+          385
+        ]
+      ]
+    },
+    "random_forest": {
+      "sample_count": 5000,
+      "accuracy": 0.8886,
+      "precision": 0.37777777777777777,
+      "recall": 0.09732824427480916,
+      "f1": 0.15477996965098634,
+      "pr_auc": 0.322346180591598,
+      "roc_auc": 0.8137381556597016,
+      "confusion_matrix": [
+        [
+          4392,
+          84
+        ],
+        [
+          473,
+          51
+        ]
+      ]
+    }
+  },
+  "test_metrics": {
+    "logistic_regression": {
+      "sample_count": 5000,
+      "accuracy": 0.8172,
+      "precision": 0.3440134907251265,
+      "recall": 0.75,
+      "f1": 0.47167630057803467,
+      "pr_auc": 0.40373373066166307,
+      "roc_auc": 0.8661264719083325,
+      "confusion_matrix": [
+        [
+          3678,
+          778
+        ],
+        [
+          136,
+          408
+        ]
+      ]
+    },
+    "random_forest": {
+      "sample_count": 5000,
+      "accuracy": 0.89,
+      "precision": 0.4732142857142857,
+      "recall": 0.0974264705882353,
+      "f1": 0.16158536585365854,
+      "pr_auc": 0.3694105095058808,
+      "roc_auc": 0.824484419553279,
+      "confusion_matrix": [
+        [
+          4397,
+          59
+        ],
+        [
+          491,
+          53
+        ]
+      ]
+    }
+  }
+}

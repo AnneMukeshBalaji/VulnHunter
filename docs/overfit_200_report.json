@@ -1,0 +1,53 @@
+{
+  "model": "microsoft/codebert-base",
+  "device": "cpu",
+  "cuda_available": false,
+  "experiment": "balanced 200-function binary-detection overfit diagnostic",
+  "sample_count": 200,
+  "class_counts": {
+    "0": 100,
+    "1": 100
+  },
+  "max_length": 128,
+  "epochs": 5,
+  "batch_size": 16,
+  "seed": 42,
+  "initial_train_metrics": {
+    "loss": 0.6950598359107971,
+    "accuracy": 0.5099999904632568
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "mean_batch_loss": 0.6929572408015912,
+      "loss": 0.6523138284683228,
+      "accuracy": 0.6600000262260437
+    },
+    {
+      "epoch": 2,
+      "mean_batch_loss": 0.635016129567073,
+      "loss": 0.5212725400924683,
+      "accuracy": 0.75
+    },
+    {
+      "epoch": 3,
+      "mean_batch_loss": 0.4834001064300537,
+      "loss": 0.3179246187210083,
+      "accuracy": 0.8799999952316284
+    },
+    {
+      "epoch": 4,
+      "mean_batch_loss": 0.32186299046644795,
+      "loss": 0.1307913213968277,
+      "accuracy": 0.9649999737739563
+    },
+    {
+      "epoch": 5,
+      "mean_batch_loss": 0.1480425024548402,
+      "loss": 0.09345228970050812,
+      "accuracy": 0.9700000286102295
+    }
+  ],
+  "checkpoint": "models/overfit_200.pt",
+  "scope_note": "Tiny diagnostic on a balanced subset, not a validation/test metric or final checkpoint; only detection loss is trained."
+}

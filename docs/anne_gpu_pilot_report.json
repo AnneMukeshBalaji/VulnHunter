@@ -1,0 +1,120 @@
+{
+  "train_csv": "data/processed/splits/train.csv",
+  "validation_csv": "data/processed/splits/validation.csv",
+  "device": "cuda",
+  "cuda_available": true,
+  "model_name": "microsoft/codebert-base",
+  "epochs": 5,
+  "batch_size": 1,
+  "learning_rate": 2e-05,
+  "max_length": 512,
+  "overlap": 128,
+  "max_train_functions": 200,
+  "max_validation_functions": 200,
+  "loss_weights": {
+    "detection": 1.0,
+    "line": 1.0,
+    "cwe": 1.0,
+    "severity": 1.0
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_chunk_losses": {
+        "detection": 0.6354059700695973,
+        "line": 0.048924283843499214,
+        "cwe": 0.2414216122724725,
+        "severity": 1.014373789582425,
+        "total": 1.9401256532859315
+      },
+      "validation_function_metrics": {
+        "function_count": 200,
+        "accuracy": 0.91,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "aggregation": "maximum vulnerable probability across chunks of each sample",
+        "threshold": 0.5
+      }
+    },
+    {
+      "epoch": 2,
+      "train_chunk_losses": {
+        "detection": 0.4298836484100412,
+        "line": 0.043519158208077925,
+        "cwe": 0.1594033515865698,
+        "severity": 1.1619017373407319,
+        "total": 1.7947078868834618
+      },
+      "validation_function_metrics": {
+        "function_count": 200,
+        "accuracy": 0.91,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "aggregation": "maximum vulnerable probability across chunks of each sample",
+        "threshold": 0.5
+      }
+    },
+    {
+      "epoch": 3,
+      "train_chunk_losses": {
+        "detection": 0.23899754085292477,
+        "line": 0.03768355246291367,
+        "cwe": 0.1467768763596157,
+        "severity": 0.9197893956091853,
+        "total": 1.3432473646233052
+      },
+      "validation_function_metrics": {
+        "function_count": 200,
+        "accuracy": 0.89,
+        "precision": 0.25,
+        "recall": 0.1111111111111111,
+        "f1": 0.15384615384615385,
+        "aggregation": "maximum vulnerable probability across chunks of each sample",
+        "threshold": 0.5
+      }
+    },
+    {
+      "epoch": 4,
+      "train_chunk_losses": {
+        "detection": 0.12045527683166822,
+        "line": 0.035586451316646256,
+        "cwe": 0.13700547205202235,
+        "severity": 0.6430664823585301,
+        "total": 0.9361136782882916
+      },
+      "validation_function_metrics": {
+        "function_count": 200,
+        "accuracy": 0.895,
+        "precision": 0.3333333333333333,
+        "recall": 0.16666666666666666,
+        "f1": 0.2222222222222222,
+        "aggregation": "maximum vulnerable probability across chunks of each sample",
+        "threshold": 0.5
+      }
+    },
+    {
+      "epoch": 5,
+      "train_chunk_losses": {
+        "detection": 0.13572432359266123,
+        "line": 0.037487106474168426,
+        "cwe": 0.12753894823199174,
+        "severity": 0.34420129571127583,
+        "total": 0.6449516709800956
+      },
+      "validation_function_metrics": {
+        "function_count": 200,
+        "accuracy": 0.91,
+        "precision": 0.5,
+        "recall": 0.1111111111111111,
+        "f1": 0.18181818181818182,
+        "aggregation": "maximum vulnerable probability across chunks of each sample",
+        "threshold": 0.5
+      }
+    }
+  ],
+  "checkpoint": "models/anne_gpu_pilot.pt",
+  "test_split_used": false,
+  "scope_note": "Initial training utility; inspect validation and label coverage before treating results as project metrics."
+}

@@ -5,9 +5,11 @@ def chunk_function(code, tokenizer, max_len=512, stride=128):
     stride:  number of tokens shared between neighbouring chunks
     Returns a list of dicts: input_ids, start, end (token positions in the full function).
     """
+    if max_len < 3:
+        raise ValueError("max_len must leave room for two special tokens and at least one code token")
     body_len = max_len - 2                      # room for <s> and </s>
-    if stride >= body_len:
-        raise ValueError("stride must be smaller than max_len - 2")
+    if stride < 0 or stride >= body_len:
+        raise ValueError("stride must be non-negative and smaller than max_len - 2")
 
     ids = tokenizer.encode(code, add_special_tokens=False)
     step = body_len - stride
@@ -26,3 +28,10 @@ def chunk_function(code, tokenizer, max_len=512, stride=128):
         start += step
 
     return chunks
+
+
+def aggregate_chunk_scores(scores):
+    """Aggregate per-chunk vulnerability scores using max pooling."""
+    if not scores:
+        raise ValueError("scores must contain at least one chunk")
+    return max(scores)

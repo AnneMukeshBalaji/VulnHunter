@@ -1,0 +1,33 @@
+{
+  "input_rows": 27318,
+  "empty_function_rows": 0,
+  "invalid_binary_label_rows": 0,
+  "raw_class_counts": {
+    "0": 14858,
+    "1": 12460
+  },
+  "duplicate_function_groups_removed": 90,
+  "duplicate_rows_removed": 90,
+  "conflicting_function_groups_removed": 86,
+  "conflicting_rows_removed": 172,
+  "output_rows": 27142,
+  "output_class_counts": {
+    "0": 14772,
+    "1": 12370
+  },
+  "shared_columns": [
+    "sample_id",
+    "source",
+    "source_project",
+    "source_commit_id",
+    "cve_id",
+    "function_code",
+    "vulnerable",
+    "vulnerable_lines",
+    "cwe_id",
+    "severity",
+    "cvss_score",
+    "fix_diff",
+    "line_label_method"
+  ]
+}

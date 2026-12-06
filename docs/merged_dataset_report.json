@@ -1,0 +1,51 @@
+{
+  "input_files": [
+    "data/processed/bigvul.csv",
+    "data/processed/devign.csv"
+  ],
+  "input_rows": 211467,
+  "skipped_invalid_rows": 0,
+  "input_class_counts": {
+    "0": 189526,
+    "1": 21941
+  },
+  "unique_function_groups": 211104,
+  "duplicate_functions_merged": 177,
+  "conflicting_functions_removed": 186,
+  "output_rows": 210918,
+  "output_class_counts": {
+    "0": 189185,
+    "1": 21733
+  },
+  "output_source_counts": {
+    "BigVul": 183962,
+    "BigVul|Devign": 177,
+    "Devign": 26779
+  },
+  "split_rows": {
+    "train": 168734,
+    "validation": 21092,
+    "test": 21092
+  },
+  "split_class_counts": {
+    "train": {
+      "0": 151348,
+      "1": 17386
+    },
+    "validation": {
+      "0": 18918,
+      "1": 2174
+    },
+    "test": {
+      "0": 18919,
+      "1": 2173
+    }
+  },
+  "split_seed": 42,
+  "fingerprint_overlap_counts": {
+    "train_validation": 0,
+    "train_test": 0,
+    "validation_test": 0
+  },
+  "split_method": "stratified 80/10/10 after normalized-function deduplication/conflict removal"
+}

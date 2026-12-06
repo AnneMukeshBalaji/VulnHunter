@@ -1,0 +1,23 @@
+{
+  "model": "microsoft/codebert-base",
+  "max_length_including_special_tokens": 512,
+  "input": "data/processed/bigvul.csv",
+  "sample_count": 184325,
+  "mean": 415.2090600840906,
+  "median": 168,
+  "p90": 848,
+  "p95": 1399,
+  "p99": 3822,
+  "max": 146722,
+  "over_512": 34018,
+  "over_510_body_tokens": 34018,
+  "histogram": {
+    "1-128": 75564,
+    "129-256": 41942,
+    "257-384": 20839,
+    "385-510": 11800,
+    "511-512": 162,
+    ">512": 34018
+  },
+  "percentile_method": "nearest-rank (ceil(p*n), 1-based)"
+}

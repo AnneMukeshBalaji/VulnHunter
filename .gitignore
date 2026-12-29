@@ -1,0 +1,42 @@
+# Local environments and secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kaggle.json
+# Caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+# Local inputs and generated artifacts
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+reports/*
+!reports/.gitkeep
+*.pt
+*.pth
+*.safetensors
+*.db
+*.sqlite*
+*.zip
+*.csv
+*.log
+# Local application, outside the offline research release
+/src/import_cvefixes_dump.py
+/src/clone_repo.py
+/src/scan_repo.py
+/src/scan_store.py
+/src/extract_functions.py
+/src/tui.py
+/tests/test_clone_repo.py
+/tests/test_scan_repo.py
+/tests/test_extract_functions.py
+/tests/test_fixes_and_tui.py
+/notebooks/09_full_training_colab.ipynb

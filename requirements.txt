@@ -1,0 +1,12 @@
+torch
+transformers
+datasets
+numpy
+scikit-learn
+pandas
+matplotlib
+GitPython
+tree-sitter
+tree-sitter-c
+tree-sitter-cpp
+pytest

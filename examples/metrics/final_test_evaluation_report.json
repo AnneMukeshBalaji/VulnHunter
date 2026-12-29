@@ -1,0 +1,267 @@
+{
+  "detection": {
+    "function_count": 21092,
+    "positive_count": 2173,
+    "negative_count": 18919,
+    "prevalence": 0.103,
+    "threshold": 0.83,
+    "accuracy": 0.9183,
+    "precision": 0.5648,
+    "recall": 0.9001,
+    "f1": 0.6941,
+    "pr_auc": 0.7797,
+    "roc_auc": 0.9602,
+    "confusion_matrix": [
+      [
+        17412,
+        1507
+      ],
+      [
+        217,
+        1956
+      ]
+    ],
+    "majority_all_zero_baseline": {
+      "accuracy": 0.897,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pr_auc_random_baseline": 0.103
+    }
+  },
+  "localization": {
+    "exact_deleted_or_replaced": {
+      "line_head": {
+        "function_count": 758,
+        "top1_accuracy": 0.566,
+        "top3_accuracy": 0.8113,
+        "top5_accuracy": 0.9037,
+        "top10_accuracy": 0.9683,
+        "mrr": 0.7073,
+        "mean_ifa": 9.0594,
+        "median_ifa": 0.0,
+        "recall_at_20pct_loc": 0.7118,
+        "random_baseline": {
+          "top1_accuracy": 0.1867,
+          "top3_accuracy": 0.3529,
+          "top5_accuracy": 0.4534,
+          "top10_accuracy": 0.6053,
+          "recall_at_20pct_loc": 0.2203
+        }
+      },
+      "attention_baseline": {
+        "function_count": 758,
+        "top1_accuracy": 0.1266,
+        "top3_accuracy": 0.4683,
+        "top5_accuracy": 0.6253,
+        "top10_accuracy": 0.785,
+        "mrr": 0.3513,
+        "mean_ifa": 14.7546,
+        "median_ifa": 3.0,
+        "recall_at_20pct_loc": 0.4342,
+        "random_baseline": {
+          "top1_accuracy": 0.1867,
+          "top3_accuracy": 0.3529,
+          "top5_accuracy": 0.4534,
+          "top10_accuracy": 0.6053,
+          "recall_at_20pct_loc": 0.2203
+        }
+      }
+    },
+    "approximate_inserted_fix_anchor": {
+      "note": "Approximate anchors only \u2014 excluded from exact localization claims.",
+      "line_head": {
+        "function_count": 229,
+        "top1_accuracy": 0.2227,
+        "top3_accuracy": 0.5328,
+        "top5_accuracy": 0.7817,
+        "top10_accuracy": 0.9039,
+        "mrr": 0.4355,
+        "mean_ifa": 24.655,
+        "median_ifa": 2.0,
+        "recall_at_20pct_loc": 0.6853,
+        "random_baseline": {
+          "top1_accuracy": 0.0762,
+          "top3_accuracy": 0.2124,
+          "top5_accuracy": 0.3095,
+          "top10_accuracy": 0.4621,
+          "recall_at_20pct_loc": 0.2277
+        }
+      },
+      "attention_baseline": {
+        "function_count": 229,
+        "top1_accuracy": 0.2576,
+        "top3_accuracy": 0.3668,
+        "top5_accuracy": 0.4541,
+        "top10_accuracy": 0.607,
+        "mrr": 0.355,
+        "mean_ifa": 40.3886,
+        "median_ifa": 6.0,
+        "recall_at_20pct_loc": 0.4408,
+        "random_baseline": {
+          "top1_accuracy": 0.0762,
+          "top3_accuracy": 0.2124,
+          "top5_accuracy": 0.3095,
+          "top10_accuracy": 0.4621,
+          "recall_at_20pct_loc": 0.2277
+        }
+      }
+    },
+    "line_head_vs_attention_alignment": {
+      "pairs_compared": 987,
+      "mean_spearman": 0.4387,
+      "mean_top3_jaccard": 0.2293,
+      "caveat": "Attention weights are heuristic visualizations, not causal explanations (see arXiv:2510.11202v1)."
+    }
+  },
+  "severity": {
+    "sample_count": 16794,
+    "accuracy": 0.6751,
+    "macro_f1": 0.6629,
+    "weighted_f1": 0.6827,
+    "labels": [
+      "Low",
+      "Medium",
+      "High",
+      "Critical"
+    ],
+    "confusion_matrix": [
+      [
+        1138,
+        84,
+        119,
+        8
+      ],
+      [
+        910,
+        5802,
+        2979,
+        377
+      ],
+      [
+        260,
+        368,
+        3609,
+        104
+      ],
+      [
+        25,
+        61,
+        162,
+        788
+      ]
+    ],
+    "per_class_support": {
+      "Low": 1349,
+      "Medium": 10068,
+      "High": 4341,
+      "Critical": 1036
+    }
+  },
+  "cwe": {
+    "sample_count": 14755,
+    "micro_f1": 0.4428,
+    "macro_f1": 0.4286,
+    "weighted_f1": 0.4524,
+    "top1_accuracy": 0.5544,
+    "top3_accuracy": 0.8184,
+    "per_class": {
+      "CWE-119": {
+        "support": 2523,
+        "precision": 0.4041,
+        "recall": 0.7983,
+        "f1": 0.5366
+      },
+      "CWE-20": {
+        "support": 1960,
+        "precision": 0.3011,
+        "recall": 0.8026,
+        "f1": 0.4379
+      },
+      "CWE-399": {
+        "support": 1512,
+        "precision": 0.2446,
+        "recall": 0.9478,
+        "f1": 0.3889
+      },
+      "CWE-125": {
+        "support": 731,
+        "precision": 0.3236,
+        "recall": 0.8687,
+        "f1": 0.4716
+      },
+      "CWE-264": {
+        "support": 1213,
+        "precision": 0.3253,
+        "recall": 0.8343,
+        "f1": 0.4681
+      },
+      "CWE-200": {
+        "support": 846,
+        "precision": 0.3072,
+        "recall": 0.8144,
+        "f1": 0.4461
+      },
+      "CWE-189": {
+        "support": 654,
+        "precision": 0.2264,
+        "recall": 0.8976,
+        "f1": 0.3616
+      },
+      "CWE-416": {
+        "support": 986,
+        "precision": 0.2601,
+        "recall": 0.929,
+        "f1": 0.4064
+      },
+      "CWE-190": {
+        "support": 351,
+        "precision": 0.3151,
+        "recall": 0.8348,
+        "f1": 0.4575
+      },
+      "CWE-362": {
+        "support": 619,
+        "precision": 0.2377,
+        "recall": 0.8918,
+        "f1": 0.3754
+      },
+      "CWE-476": {
+        "support": 415,
+        "precision": 0.2793,
+        "recall": 0.8723,
+        "f1": 0.4231
+      },
+      "CWE-787": {
+        "support": 264,
+        "precision": 0.2244,
+        "recall": 0.8144,
+        "f1": 0.3519
+      },
+      "CWE-284": {
+        "support": 238,
+        "precision": 0.2471,
+        "recall": 0.7269,
+        "f1": 0.3689
+      },
+      "CWE-254": {
+        "support": 298,
+        "precision": 0.3222,
+        "recall": 0.7752,
+        "f1": 0.4552
+      },
+      "CWE-310": {
+        "support": 148,
+        "precision": 0.282,
+        "recall": 0.7297,
+        "f1": 0.4068
+      },
+      "Other": {
+        "support": 1997,
+        "precision": 0.3769,
+        "recall": 0.7531,
+        "f1": 0.5024
+      }
+    }
+  }
+}

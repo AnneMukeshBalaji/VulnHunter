@@ -1,0 +1,54 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "elapsed_seconds": 9702.33,
+      "train_chunk_losses": {
+        "detection": 0.8461299275382583,
+        "line": 0.2356703156312867,
+        "cwe": 0.7381979311154627,
+        "severity": 0.37604514690033575,
+        "total": 2.196043320815319
+      },
+      "validation_function_metrics": {
+        "function_count": 21092,
+        "positive_count": 2174,
+        "prevalence": 0.1031,
+        "majority_all_zero_accuracy": 0.8969,
+        "accuracy": 0.8994405461786459,
+        "precision": 0.5064808021521154,
+        "recall": 0.952621895124195,
+        "f1": 0.6613444036404279,
+        "pr_auc": 0.7648753417399194,
+        "roc_auc": 0.9604481350928855,
+        "aggregation": "maximum vulnerable probability across chunks of each sample",
+        "threshold": 0.5
+      }
+    },
+    {
+      "epoch": 2,
+      "elapsed_seconds": 9686.71,
+      "train_chunk_losses": {
+        "detection": 0.6712462794073616,
+        "line": 0.1360490419952523,
+        "cwe": 0.4268183813754863,
+        "severity": 0.21881226136611714,
+        "total": 1.4529259637354421
+      },
+      "validation_function_metrics": {
+        "function_count": 21092,
+        "positive_count": 2174,
+        "prevalence": 0.1031,
+        "majority_all_zero_accuracy": 0.8969,
+        "accuracy": 0.8939882419874834,
+        "precision": 0.49267139479905436,
+        "recall": 0.9586016559337627,
+        "f1": 0.650843222985634,
+        "pr_auc": 0.7522516615884215,
+        "roc_auc": 0.9610683370529646,
+        "aggregation": "maximum vulnerable probability across chunks of each sample",
+        "threshold": 0.5
+      }
+    }
+  ]
+}

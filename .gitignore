@@ -1,5 +1,6 @@
 # Local environments and secrets
 .venv/
+.venv-offline/
 venv/
 .env
 .env.*
